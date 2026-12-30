@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+body {
+    background-color: #000000;
+    color: #5eff00;
+    margin: 0;
+    padding: 0;
+    font-family: Google Sans Code;
+    text-align: center;
+    user-select: none;
+}
+#wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    width: 100vw;
+    height: 75vh;
+}
+#click {
+    width: 250px;
+    height: 250px;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    background: url("./cat1.jpg") center / cover no-repeat;
+}
+#click:active {
+    background-image: url("./cat2.jpg");
+}
+#GUI {
+    width: 100vw;
+    height: 20vh;
+    justify-items: center;
+    text-align: center;
+}
+#shopBtn {
+    background: url("./shop.png") center / cover no-repeat;
+    width: 50px;
+    height: 50px;
+}
+.coin {
+    background: url("./coin.png") center / cover no-repeat;
+    width: 50px;
+    height: 50px;
+    padding-top: 50px;
+}
+.coin a {
+    margin: 50px;
+}
+#shop {
+    background-color: rgb(95, 19, 0);
+    width: 250px;
+    height: 250px;
+    overflow-y: auto;
+    display: none;
+}
+.shopItem {
+    margin: 12.5px;
+    width: 200px;
+    height: 50px;
+    background-color: #a83500;
+}
+.shopImg {
+    margin: 5px;
+    height: 40px;
+    width: 40px;
+}
+.shopButton {
+    border: none;
+    color: black;
+}
+.shopButton:disabled {
+    cursor: default;
+    opacity: 1;
+}
+#close {
+    width: 50px;
+    height: 50px;
+    border: 0;
+    color: black;
+    border-radius: 50px;
+    background-color: red;
+    font-size: 25px;
+}
+#close:hover:active {
+    background-color: white;
+}
+#close:hover {
+    background-color: rgb(146, 0, 0);
+}
+#close:active {
+    background-color: white;
+}
+.itemP {
+    color: white;
+    font-size: 9px;
+}
